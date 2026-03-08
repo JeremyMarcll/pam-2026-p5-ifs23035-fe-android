@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">pam-2026-p5-ifs23035-be.delcom.org</domain>
+    </domain-config>
+</network-security-config>
